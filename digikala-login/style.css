@@ -1,0 +1,43 @@
+body,html{
+    width: 100%;
+    height: 100%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.w-20{
+    width: 25rem;
+    height: 27rem;
+}
+
+.rounded-6{
+    border-radius: 10px;
+}
+
+.logo-size{
+    width: 150px;
+    height: 40px;
+}
+
+.fs-7{
+    font-size: 11px;
+}
+
+.input-shape{
+    height: 3.2rem;
+    border: 1px solid gray;
+    border-radius: 10px;
+    outline: none;
+}
+
+.btn{
+    height: 3.2rem;
+}
+
+a{
+    text-decoration: none;
+}
